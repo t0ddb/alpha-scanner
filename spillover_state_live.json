@@ -1,14 +1,5 @@
 {
   "positions": {
-    "ILMN": {
-      "entry_date": "2026-07-10",
-      "entry_price": 190.1999969482422,
-      "shares": 2,
-      "cost_basis": 380.3999938964844,
-      "entry_score": 9.3,
-      "skip_reason_at_entry": "Cap Hit",
-      "intended_slot_dollars": 413.70105000000007
-    },
     "SDGR": {
       "entry_date": "2026-08-13",
       "entry_price": 18.459999084472656,
@@ -28,6 +19,6 @@
       "intended_slot_dollars": 489.54562000000004
     }
   },
-  "last_run_date": "2026-11-28",
-  "cumulative_pnl": -2617.97
+  "last_run_date": "2026-12-01",
+  "cumulative_pnl": -2572.39
 }

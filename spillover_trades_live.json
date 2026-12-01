@@ -586,5 +586,19 @@
     "skip_reason_at_entry": "Cap Hit",
     "entry_score": 9.0,
     "intended_slot_dollars": 481.71208000000007
+  },
+  {
+    "ticker": "ILMN",
+    "entry_date": "2026-07-10",
+    "exit_date": "2026-12-01",
+    "entry_price": 190.1999969482422,
+    "exit_price": 212.99000549316406,
+    "shares": 2,
+    "pnl": 45.58,
+    "pnl_pct": 0.1198,
+    "exit_reason": "score_exit",
+    "skip_reason_at_entry": "Cap Hit",
+    "entry_score": 9.3,
+    "intended_slot_dollars": 413.70105000000007
   }
 ]
