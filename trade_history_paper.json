@@ -1432,6 +1432,21 @@
       "hold_days": 56,
       "score_at_entry": 9.6,
       "alpaca_order_id": "a4f504c8-9056-4031-baa0-d8846bde1aa9"
+    },
+    {
+      "ticker": "MSFT",
+      "side": "sell",
+      "date": "2026-12-01",
+      "price": 487.25,
+      "qty": 11.0,
+      "proceeds": 5359.75,
+      "pnl": -610.46,
+      "pnl_pct": -10.23,
+      "score_at_exit": 2.4,
+      "reason": "Score exit (score 2.4 < 5.0)",
+      "hold_days": 49,
+      "score_at_entry": 9.4,
+      "alpaca_order_id": "6be227a8-949c-403e-ad70-5c55f02075eb"
     }
   ]
 }

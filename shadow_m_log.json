@@ -19581,5 +19581,74 @@
         "unrealized_pnl_pct": 0.0
       }
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "entries": [],
+    "exits": [],
+    "skipped": [],
+    "stops_fired": [],
+    "candidates_total": 0,
+    "equity": 86355.25,
+    "cash": 20758.88,
+    "positions_count": 8,
+    "positions": [
+      {
+        "ticker": "S",
+        "shares": 375,
+        "entry_price": 19.6299991607666,
+        "current_price": 25.889999389648438,
+        "unrealized_pnl_pct": 0.3189
+      },
+      {
+        "ticker": "SDGR",
+        "shares": 360,
+        "entry_price": 20.8799991607666,
+        "current_price": 26.030000686645508,
+        "unrealized_pnl_pct": 0.2466
+      },
+      {
+        "ticker": "ZS",
+        "shares": 43,
+        "entry_price": 193.0500030517578,
+        "current_price": 260.4599914550781,
+        "unrealized_pnl_pct": 0.3492
+      },
+      {
+        "ticker": "AI",
+        "shares": 669,
+        "entry_price": 12.289999961853027,
+        "current_price": 10.460000038146973,
+        "unrealized_pnl_pct": -0.1489
+      },
+      {
+        "ticker": "TSLA",
+        "shares": 18,
+        "entry_price": 403.82000732421875,
+        "current_price": 413.7300109863281,
+        "unrealized_pnl_pct": 0.0245
+      },
+      {
+        "ticker": "BIO",
+        "shares": 18,
+        "entry_price": 386.0,
+        "current_price": 364.9599914550781,
+        "unrealized_pnl_pct": -0.0545
+      },
+      {
+        "ticker": "AZTA",
+        "shares": 148,
+        "entry_price": 45.810001373291016,
+        "current_price": 49.7599983215332,
+        "unrealized_pnl_pct": 0.0862
+      },
+      {
+        "ticker": "GSAT",
+        "shares": 80,
+        "entry_price": 86.61000061035156,
+        "current_price": 86.7300033569336,
+        "unrealized_pnl_pct": 0.0014
+      }
+    ]
   }
 ]

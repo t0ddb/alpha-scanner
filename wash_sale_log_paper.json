@@ -1,9 +1,9 @@
 {
   "cooldowns": {
-    "NOW": {
-      "cooldown_until": "2026-11-28",
-      "exit_date": "2026-10-29",
-      "loss_amount": -2776.92
+    "MSFT": {
+      "cooldown_until": "2026-12-31",
+      "exit_date": "2026-12-01",
+      "loss_amount": -610.46
     },
     "PLTR": {
       "cooldown_until": "2026-12-03",
