@@ -19650,5 +19650,90 @@
         "unrealized_pnl_pct": 0.0014
       }
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "entries": [],
+    "exits": [],
+    "skipped": [
+      {
+        "ticker": "SEI",
+        "score": 7.6,
+        "reason": "persistence failed (priors [4.8, 4.7, 4.5])"
+      },
+      {
+        "ticker": "AAPL",
+        "score": 7.5,
+        "reason": "persistence failed (priors [7.2, 7.2, 6.8])"
+      },
+      {
+        "ticker": "ANET",
+        "score": 7.75,
+        "reason": "persistence failed (priors [5.7, 5.0, 4.9])"
+      }
+    ],
+    "stops_fired": [],
+    "candidates_total": 0,
+    "equity": 86711.05,
+    "cash": 20758.88,
+    "positions_count": 8,
+    "positions": [
+      {
+        "ticker": "S",
+        "shares": 375,
+        "entry_price": 19.6299991607666,
+        "current_price": 25.3700008392334,
+        "unrealized_pnl_pct": 0.2924
+      },
+      {
+        "ticker": "SDGR",
+        "shares": 360,
+        "entry_price": 20.8799991607666,
+        "current_price": 27.729999542236328,
+        "unrealized_pnl_pct": 0.3281
+      },
+      {
+        "ticker": "ZS",
+        "shares": 43,
+        "entry_price": 193.0500030517578,
+        "current_price": 254.4199981689453,
+        "unrealized_pnl_pct": 0.3179
+      },
+      {
+        "ticker": "AI",
+        "shares": 669,
+        "entry_price": 12.289999961853027,
+        "current_price": 10.694999694824219,
+        "unrealized_pnl_pct": -0.1298
+      },
+      {
+        "ticker": "TSLA",
+        "shares": 18,
+        "entry_price": 403.82000732421875,
+        "current_price": 422.7850036621094,
+        "unrealized_pnl_pct": 0.047
+      },
+      {
+        "ticker": "BIO",
+        "shares": 18,
+        "entry_price": 386.0,
+        "current_price": 368.0899963378906,
+        "unrealized_pnl_pct": -0.0464
+      },
+      {
+        "ticker": "AZTA",
+        "shares": 148,
+        "entry_price": 45.810001373291016,
+        "current_price": 48.595001220703125,
+        "unrealized_pnl_pct": 0.0608
+      },
+      {
+        "ticker": "GSAT",
+        "shares": 80,
+        "entry_price": 86.61000061035156,
+        "current_price": 86.66000366210938,
+        "unrealized_pnl_pct": 0.0006
+      }
+    ]
   }
 ]

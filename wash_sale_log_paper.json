@@ -1,5 +1,10 @@
 {
   "cooldowns": {
+    "MDT": {
+      "cooldown_until": "2027-01-01",
+      "exit_date": "2026-12-02",
+      "loss_amount": -640.14
+    },
     "MSFT": {
       "cooldown_until": "2026-12-31",
       "exit_date": "2026-12-01",

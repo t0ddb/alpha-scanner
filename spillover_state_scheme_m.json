@@ -27,15 +27,6 @@
       "skip_reason_at_entry": "No Cash",
       "intended_slot_dollars": 7945.697303449547
     },
-    "MDT": {
-      "entry_date": "2026-11-06",
-      "entry_price": 104.95999908447266,
-      "shares": 71,
-      "cost_basis": 7452.159934997559,
-      "entry_score": 8.4,
-      "skip_reason_at_entry": "No Cash",
-      "intended_slot_dollars": 7512.161208270347
-    },
     "BIO": {
       "entry_date": "2026-11-12",
       "entry_price": 386.4800109863281,
@@ -55,6 +46,6 @@
       "intended_slot_dollars": 7341.306352237118
     }
   },
-  "last_run_date": "2026-12-01",
-  "cumulative_pnl": -70294.66
+  "last_run_date": "2026-12-02",
+  "cumulative_pnl": -71069.4
 }

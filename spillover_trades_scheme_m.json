@@ -1006,5 +1006,19 @@
     "skip_reason_at_entry": "No Cash",
     "entry_score": 8.0,
     "intended_slot_dollars": 8227.743958043015
+  },
+  {
+    "ticker": "MDT",
+    "entry_date": "2026-11-06",
+    "exit_date": "2026-12-02",
+    "entry_price": 104.95999908447266,
+    "exit_price": 94.04820251464844,
+    "shares": 71,
+    "pnl": -774.74,
+    "pnl_pct": -0.104,
+    "exit_reason": "score_exit",
+    "skip_reason_at_entry": "No Cash",
+    "entry_score": 8.4,
+    "intended_slot_dollars": 7512.161208270347
   }
 ]

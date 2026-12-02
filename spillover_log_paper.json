@@ -12179,5 +12179,28 @@
         "unrealized_pnl_pct": 0.4101
       }
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "mode": "paper",
+    "entries": [],
+    "exits": [],
+    "stops_fired": [],
+    "skipped_dup": [],
+    "open_positions": 1,
+    "open_value": 13393.59,
+    "open_unrealized_pnl": 4477.41,
+    "realized_cumulative_pnl": -49623.67,
+    "total_pnl": -45146.26,
+    "positions": [
+      {
+        "ticker": "SDGR",
+        "shares": 483,
+        "entry_price": 18.459999084472656,
+        "current_price": 27.729999542236328,
+        "unrealized_pnl": 4477.41,
+        "unrealized_pnl_pct": 0.5022
+      }
+    ]
   }
 ]
