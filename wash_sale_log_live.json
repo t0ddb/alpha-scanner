@@ -5,6 +5,11 @@
       "exit_date": "2026-11-18",
       "loss_amount": -53.0
     },
+    "MDT": {
+      "cooldown_until": "2027-01-01",
+      "exit_date": "2026-12-02",
+      "loss_amount": -30.0
+    },
     "S": {
       "cooldown_until": "2026-12-06",
       "exit_date": "2026-11-06",
