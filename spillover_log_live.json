@@ -13030,5 +13030,35 @@
         "unrealized_pnl_pct": 0.2016
       }
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "mode": "live",
+    "entries": [],
+    "exits": [
+      {
+        "ticker": "SDGR",
+        "entry_price": 18.459999084472656,
+        "exit_price": 25.540000915527344,
+        "exit_score": 3.0
+      }
+    ],
+    "stops_fired": [],
+    "skipped_dup": [],
+    "open_positions": 1,
+    "open_value": 608.76,
+    "open_unrealized_pnl": 188.4,
+    "realized_cumulative_pnl": -2402.47,
+    "total_pnl": -2214.07,
+    "positions": [
+      {
+        "ticker": "ZS",
+        "shares": 2,
+        "entry_price": 210.17999267578125,
+        "current_price": 304.3800048828125,
+        "unrealized_pnl": 188.4,
+        "unrealized_pnl_pct": 0.4482
+      }
+    ]
   }
 ]

@@ -1,14 +1,5 @@
 {
   "positions": {
-    "SDGR": {
-      "entry_date": "2026-08-13",
-      "entry_price": 18.459999084472656,
-      "shares": 24,
-      "cost_basis": 443.03997802734375,
-      "entry_score": 9.1,
-      "skip_reason_at_entry": "Cap Hit",
-      "intended_slot_dollars": 448.14605000000006
-    },
     "ZS": {
       "entry_date": "2026-09-22",
       "entry_price": 210.17999267578125,
@@ -19,6 +10,6 @@
       "intended_slot_dollars": 489.54562000000004
     }
   },
-  "last_run_date": "2026-12-02",
-  "cumulative_pnl": -2572.39
+  "last_run_date": "2026-12-03",
+  "cumulative_pnl": -2402.47
 }
