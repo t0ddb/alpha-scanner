@@ -1462,6 +1462,21 @@
       "hold_days": 27,
       "score_at_entry": 9.9,
       "alpaca_order_id": "5eb3d3bc-beb5-450c-9b3d-4311e3f7da17"
+    },
+    {
+      "ticker": "SDGR",
+      "side": "sell",
+      "date": "2026-12-03",
+      "price": 25.58,
+      "qty": 412.0,
+      "proceeds": 10538.96,
+      "pnl": 2366.36,
+      "pnl_pct": 28.95,
+      "score_at_exit": 3.0,
+      "reason": "Score exit (score 3.0 < 5.0)",
+      "hold_days": 105,
+      "score_at_entry": 9.2,
+      "alpaca_order_id": "ca01dada-b2d2-41e7-9ac2-2db3df54952b"
     }
   ]
 }

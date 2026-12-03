@@ -12202,5 +12202,26 @@
         "unrealized_pnl_pct": 0.5022
       }
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "mode": "paper",
+    "entries": [],
+    "exits": [
+      {
+        "ticker": "SDGR",
+        "entry_price": 18.459999084472656,
+        "exit_price": 25.540000915527344,
+        "exit_score": 3.0
+      }
+    ],
+    "stops_fired": [],
+    "skipped_dup": [],
+    "open_positions": 0,
+    "open_value": 0.0,
+    "open_unrealized_pnl": 0.0,
+    "realized_cumulative_pnl": -46204.03,
+    "total_pnl": -46204.03,
+    "positions": []
   }
 ]

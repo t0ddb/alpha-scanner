@@ -1020,5 +1020,33 @@
     "skip_reason_at_entry": "No Cash",
     "entry_score": 8.4,
     "intended_slot_dollars": 7512.161208270347
+  },
+  {
+    "ticker": "SDGR",
+    "entry_date": "2026-08-28",
+    "exit_date": "2026-12-03",
+    "entry_price": 20.40999984741211,
+    "exit_price": 25.59000015258789,
+    "shares": 396,
+    "pnl": 2051.28,
+    "pnl_pct": 0.2538,
+    "exit_reason": "score_exit",
+    "skip_reason_at_entry": "No Cash",
+    "entry_score": 7.55,
+    "intended_slot_dollars": 8085.415514201736
+  },
+  {
+    "ticker": "BIO",
+    "entry_date": "2026-11-12",
+    "exit_date": "2026-12-03",
+    "entry_price": 386.4800109863281,
+    "exit_price": 364.9649963378906,
+    "shares": 18,
+    "pnl": -387.27,
+    "pnl_pct": -0.0557,
+    "exit_reason": "score_exit",
+    "skip_reason_at_entry": "No Cash",
+    "entry_score": 8.65,
+    "intended_slot_dollars": 7341.306352237118
   }
 ]

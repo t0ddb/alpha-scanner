@@ -531,5 +531,44 @@
     "exit_reason": "score_exit",
     "entry_score": 8.15,
     "sequence_tags_at_entry": "BONUS: n_led_ich=1 (+0.3; 1-led-Ich mean +50% (n=546))"
+  },
+  {
+    "ticker": "SDGR",
+    "entry_date": "2026-09-02",
+    "exit_date": "2026-12-03",
+    "entry_price": 20.8799991607666,
+    "exit_price": 25.545000076293945,
+    "shares": 360,
+    "pnl": 1679.4,
+    "pnl_pct": 0.2234,
+    "exit_reason": "score_exit",
+    "entry_score": 8.25,
+    "sequence_tags_at_entry": "PENALTY: first_three_pat=ich\u2192roc\u2192rs (-0.4; first-3 mean +0.3% (n=74))"
+  },
+  {
+    "ticker": "AI",
+    "entry_date": "2026-10-29",
+    "exit_date": "2026-12-03",
+    "entry_price": 12.289999961853027,
+    "exit_price": 7.275000095367432,
+    "shares": 669,
+    "pnl": -3355.03,
+    "pnl_pct": -0.4081,
+    "exit_reason": "stop_loss",
+    "entry_score": 8.2,
+    "sequence_tags_at_entry": "PENALTY: last_two=atr\u2192rs (-0.3; last-2 mean +6.4% (n=69))"
+  },
+  {
+    "ticker": "BIO",
+    "entry_date": "2026-11-13",
+    "exit_date": "2026-12-03",
+    "entry_price": 386.0,
+    "exit_price": 364.9649963378906,
+    "shares": 18,
+    "pnl": -378.63,
+    "pnl_pct": -0.0545,
+    "exit_reason": "score_exit",
+    "entry_score": 8.8,
+    "sequence_tags_at_entry": "BONUS: first_firer=dtf (+0.4; first-firer mean +61%, 95% win (n=77))|BONUS: n_led_ich=2 (+0.5; 2-led-Ich mean +76% (n=218))|BONUS: first_two_types_str=MOMENTUM\u2192VOL (+0.3; type mean +58% (n=255))"
   }
 ]

@@ -20550,5 +20550,57 @@
         "unrealized_pnl_pct": -0.0136
       }
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "mode": "scheme_m",
+    "entries": [],
+    "exits": [
+      {
+        "ticker": "SDGR",
+        "entry_price": 20.40999984741211,
+        "exit_price": 25.59000015258789,
+        "exit_score": 4.4
+      },
+      {
+        "ticker": "BIO",
+        "entry_price": 386.4800109863281,
+        "exit_price": 364.9649963378906,
+        "exit_score": 3.8
+      }
+    ],
+    "stops_fired": [],
+    "skipped_dup": [],
+    "open_positions": 3,
+    "open_value": 29562.39,
+    "open_unrealized_pnl": 5974.33,
+    "realized_cumulative_pnl": -69405.39,
+    "total_pnl": -63431.06,
+    "positions": [
+      {
+        "ticker": "ZS",
+        "shares": 39,
+        "entry_price": 214.63999938964844,
+        "current_price": 304.44000244140625,
+        "unrealized_pnl": 3502.2,
+        "unrealized_pnl_pct": 0.4184
+      },
+      {
+        "ticker": "AZTA",
+        "shares": 213,
+        "entry_price": 37.18000030517578,
+        "current_price": 49.30500030517578,
+        "unrealized_pnl": 2582.62,
+        "unrealized_pnl_pct": 0.3261
+      },
+      {
+        "ticker": "ZBH",
+        "shares": 68,
+        "entry_price": 107.31999969482422,
+        "current_price": 105.69499969482422,
+        "unrealized_pnl": -110.5,
+        "unrealized_pnl_pct": -0.0151
+      }
+    ]
   }
 ]

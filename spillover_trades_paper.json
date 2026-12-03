@@ -628,5 +628,19 @@
     "skip_reason_at_entry": "Full",
     "entry_score": 9.0,
     "intended_slot_dollars": 9401.46644
+  },
+  {
+    "ticker": "SDGR",
+    "entry_date": "2026-08-13",
+    "exit_date": "2026-12-03",
+    "entry_price": 18.459999084472656,
+    "exit_price": 25.540000915527344,
+    "shares": 483,
+    "pnl": 3419.64,
+    "pnl_pct": 0.3835,
+    "exit_reason": "score_exit",
+    "skip_reason_at_entry": "Full",
+    "entry_score": 9.1,
+    "intended_slot_dollars": 8926.61431
   }
 ]
