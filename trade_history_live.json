@@ -1170,6 +1170,17 @@
       "hold_days": 105,
       "score_at_entry": 9.2,
       "alpaca_order_id": "e8af3ab8-5d7d-48b8-8dee-2acf3503faef"
+    },
+    {
+      "ticker": "ZS",
+      "side": "buy",
+      "date": "2026-12-04",
+      "price": 297.03,
+      "qty": 1.0,
+      "cost_basis": 297.03,
+      "score_at_entry": 9.6,
+      "reason": "Score \u2265 9.0 + 3d persist",
+      "alpaca_order_id": "1856fd05-e1aa-4a6d-b087-94669e6d85f5"
     }
   ]
 }

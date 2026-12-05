@@ -45,6 +45,13 @@
       "loss_exit_date": "2026-10-02",
       "reentry_date": "2026-10-23",
       "ticker": "WDAY"
+    },
+    {
+      "days_between": 21,
+      "loss_amount": -14.32,
+      "loss_exit_date": "2026-11-13",
+      "reentry_date": "2026-12-04",
+      "ticker": "ZS"
     }
   ]
 }
