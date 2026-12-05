@@ -10,11 +10,6 @@
       "exit_date": "2026-12-01",
       "loss_amount": -610.46
     },
-    "PLTR": {
-      "cooldown_until": "2026-12-03",
-      "exit_date": "2026-11-03",
-      "loss_amount": -818.4
-    },
     "PSIX": {
       "cooldown_until": "2026-12-05",
       "exit_date": "2026-11-05",
@@ -45,6 +40,13 @@
       "loss_exit_date": "2026-10-02",
       "reentry_date": "2026-10-23",
       "ticker": "WDAY"
+    },
+    {
+      "days_between": 17,
+      "loss_amount": -471.5,
+      "loss_exit_date": "2026-11-17",
+      "reentry_date": "2026-12-04",
+      "ticker": "ZS"
     }
   ]
 }

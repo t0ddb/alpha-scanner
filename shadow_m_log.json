@@ -19809,5 +19809,74 @@
         "unrealized_pnl_pct": 0.0011
       }
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "entries": [],
+    "exits": [],
+    "skipped": [
+      {
+        "ticker": "PANW",
+        "score": 8.15,
+        "reason": "persistence failed (priors [7.0, 6.1, 5.8])"
+      },
+      {
+        "ticker": "SEI",
+        "score": 8.1,
+        "reason": "persistence failed (priors [7.3, 7.6, 4.8])"
+      },
+      {
+        "ticker": "ZBH",
+        "score": 7.75,
+        "reason": "persistence failed (priors [6.0, 6.2, 5.8])"
+      },
+      {
+        "ticker": "AAPL",
+        "score": 8.0,
+        "reason": "persistence failed (priors [8.1, 7.5, 7.2])"
+      }
+    ],
+    "stops_fired": [],
+    "candidates_total": 0,
+    "equity": 87727.73,
+    "cash": 41391.42,
+    "positions_count": 5,
+    "positions": [
+      {
+        "ticker": "S",
+        "shares": 375,
+        "entry_price": 19.6299991607666,
+        "current_price": 31.889999389648438,
+        "unrealized_pnl_pct": 0.6246
+      },
+      {
+        "ticker": "ZS",
+        "shares": 43,
+        "entry_price": 193.0500030517578,
+        "current_price": 296.94000244140625,
+        "unrealized_pnl_pct": 0.5382
+      },
+      {
+        "ticker": "TSLA",
+        "shares": 18,
+        "entry_price": 403.82000732421875,
+        "current_price": 410.6499938964844,
+        "unrealized_pnl_pct": 0.0169
+      },
+      {
+        "ticker": "AZTA",
+        "shares": 148,
+        "entry_price": 45.810001373291016,
+        "current_price": 49.47999954223633,
+        "unrealized_pnl_pct": 0.0801
+      },
+      {
+        "ticker": "GSAT",
+        "shares": 80,
+        "entry_price": 86.61000061035156,
+        "current_price": 86.18000030517578,
+        "unrealized_pnl_pct": -0.005
+      }
+    ]
   }
 ]
