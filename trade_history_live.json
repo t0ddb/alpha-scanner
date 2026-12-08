@@ -1181,6 +1181,17 @@
       "score_at_entry": 9.6,
       "reason": "Score \u2265 9.0 + 3d persist",
       "alpaca_order_id": "1856fd05-e1aa-4a6d-b087-94669e6d85f5"
+    },
+    {
+      "ticker": "S",
+      "side": "buy",
+      "date": "2026-12-07",
+      "price": 32.215,
+      "qty": 13.0,
+      "cost_basis": 418.8,
+      "score_at_entry": 9.6,
+      "reason": "Score \u2265 9.0 + 3d persist",
+      "alpaca_order_id": "6569e05c-0404-41ff-811a-72d1f106b716"
     }
   ]
 }
