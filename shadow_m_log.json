@@ -19878,5 +19878,85 @@
         "unrealized_pnl_pct": -0.005
       }
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "entries": [
+      {
+        "ticker": "AAPL",
+        "score": 7.7,
+        "entry_price": 349.4599914550781,
+        "shares": 20,
+        "cost": 6989.2,
+        "sequence_tags": "BONUS: first_firer=dtf (+0.4; first-firer mean +61%, 95% win (n=77))|BONUS: n_led_ich=1 (+0.3; 1-led-Ich mean +50% (n=546))"
+      }
+    ],
+    "exits": [],
+    "skipped": [
+      {
+        "ticker": "PANW",
+        "score": 8.15,
+        "reason": "persistence failed (priors [8.2, 7.0, 6.1])"
+      },
+      {
+        "ticker": "GEHC",
+        "score": 7.5,
+        "reason": "persistence failed (priors [6.5, 4.8, 4.1])"
+      },
+      {
+        "ticker": "LDOS",
+        "score": 8.3,
+        "reason": "persistence failed (priors [6.7, 6.0, 4.9])"
+      }
+    ],
+    "stops_fired": [],
+    "candidates_total": 1,
+    "equity": 85997.03,
+    "cash": 34402.22,
+    "positions_count": 6,
+    "positions": [
+      {
+        "ticker": "S",
+        "shares": 375,
+        "entry_price": 19.6299991607666,
+        "current_price": 32.220001220703125,
+        "unrealized_pnl_pct": 0.6414
+      },
+      {
+        "ticker": "ZS",
+        "shares": 43,
+        "entry_price": 193.0500030517578,
+        "current_price": 273.8500061035156,
+        "unrealized_pnl_pct": 0.4185
+      },
+      {
+        "ticker": "TSLA",
+        "shares": 18,
+        "entry_price": 403.82000732421875,
+        "current_price": 368.1199951171875,
+        "unrealized_pnl_pct": -0.0884
+      },
+      {
+        "ticker": "AZTA",
+        "shares": 148,
+        "entry_price": 45.810001373291016,
+        "current_price": 48.75,
+        "unrealized_pnl_pct": 0.0642
+      },
+      {
+        "ticker": "GSAT",
+        "shares": 80,
+        "entry_price": 86.61000061035156,
+        "current_price": 86.33000183105469,
+        "unrealized_pnl_pct": -0.0032
+      },
+      {
+        "ticker": "AAPL",
+        "shares": 20,
+        "entry_price": 349.4599914550781,
+        "current_price": 349.4599914550781,
+        "unrealized_pnl_pct": 0.0
+      }
+    ]
   }
 ]

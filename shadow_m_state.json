@@ -39,9 +39,17 @@
       "entry_score": 8.2,
       "cost_basis": 6928.800048828125,
       "sequence_tags": "BONUS: first_firer=dtf (+0.4; first-firer mean +61%, 95% win (n=77))|BONUS: n_led_ich=2 (+0.5; 2-led-Ich mean +76% (n=218))"
+    },
+    "AAPL": {
+      "entry_date": "2026-12-08",
+      "entry_price": 349.4599914550781,
+      "shares": 20,
+      "entry_score": 7.7,
+      "cost_basis": 6989.1998291015625,
+      "sequence_tags": "BONUS: first_firer=dtf (+0.4; first-firer mean +61%, 95% win (n=77))|BONUS: n_led_ich=1 (+0.3; 1-led-Ich mean +50% (n=546))"
     }
   },
-  "cash": 41391.422953009605,
+  "cash": 34402.22312390804,
   "starting_equity": 100000.0,
-  "last_run_date": "2026-12-05"
+  "last_run_date": "2026-12-08"
 }
