@@ -20029,5 +20029,87 @@
         "unrealized_pnl_pct": 0.0131
       }
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "entries": [
+      {
+        "ticker": "PANW",
+        "score": 8.4,
+        "entry_price": 455.8699951171875,
+        "shares": 15,
+        "cost": 6838.05,
+        "sequence_tags": "BONUS: first_firer=atr (+0.4; first-firer mean +78% (n=126))|PENALTY: n_led_ich=5 (-0.3; 5-led-Ich mean +19.9% (n=78))"
+      }
+    ],
+    "exits": [],
+    "skipped": [
+      {
+        "ticker": "SEI",
+        "score": 8.25,
+        "reason": "persistence failed (priors [5.8, 6.9, 8.1])"
+      },
+      {
+        "ticker": "LDOS",
+        "score": 8.35,
+        "reason": "persistence failed (priors [8.1, 8.3, 6.7])"
+      }
+    ],
+    "stops_fired": [],
+    "candidates_total": 1,
+    "equity": 85476.84,
+    "cash": 27564.17,
+    "positions_count": 7,
+    "positions": [
+      {
+        "ticker": "S",
+        "shares": 375,
+        "entry_price": 19.6299991607666,
+        "current_price": 32.11000061035156,
+        "unrealized_pnl_pct": 0.6358
+      },
+      {
+        "ticker": "ZS",
+        "shares": 43,
+        "entry_price": 193.0500030517578,
+        "current_price": 275.07000732421875,
+        "unrealized_pnl_pct": 0.4249
+      },
+      {
+        "ticker": "TSLA",
+        "shares": 18,
+        "entry_price": 403.82000732421875,
+        "current_price": 349.0199890136719,
+        "unrealized_pnl_pct": -0.1357
+      },
+      {
+        "ticker": "AZTA",
+        "shares": 148,
+        "entry_price": 45.810001373291016,
+        "current_price": 47.0,
+        "unrealized_pnl_pct": 0.026
+      },
+      {
+        "ticker": "GSAT",
+        "shares": 80,
+        "entry_price": 86.61000061035156,
+        "current_price": 86.5199966430664,
+        "unrealized_pnl_pct": -0.001
+      },
+      {
+        "ticker": "AAPL",
+        "shares": 20,
+        "entry_price": 349.4599914550781,
+        "current_price": 352.2699890136719,
+        "unrealized_pnl_pct": 0.008
+      },
+      {
+        "ticker": "PANW",
+        "shares": 15,
+        "entry_price": 455.8699951171875,
+        "current_price": 455.8699951171875,
+        "unrealized_pnl_pct": 0.0
+      }
+    ]
   }
 ]

@@ -1499,6 +1499,17 @@
       "score_at_entry": 9.6,
       "reason": "Score \u2265 9.0 + 3d persist",
       "alpaca_order_id": "b298590f-3aca-47c1-aef3-b31ceeb09464"
+    },
+    {
+      "ticker": "PANW",
+      "side": "buy",
+      "date": "2026-12-10",
+      "price": 455.76,
+      "qty": 17.0,
+      "cost_basis": 7747.92,
+      "score_at_entry": 9.8,
+      "reason": "Score \u2265 9.0 + 3d persist",
+      "alpaca_order_id": "6326b1cb-5f76-46da-886e-d9ae1040200f"
     }
   ]
 }
