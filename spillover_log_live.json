@@ -13129,5 +13129,33 @@
         "unrealized_pnl_pct": 0.3672
       }
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "mode": "live",
+    "entries": [],
+    "exits": [],
+    "stops_fired": [],
+    "skipped_dup": [
+      {
+        "ticker": "PANW",
+        "reason": "intended_slot_dollars <= 0"
+      }
+    ],
+    "open_positions": 1,
+    "open_value": 550.14,
+    "open_unrealized_pnl": 129.78,
+    "realized_cumulative_pnl": -2402.47,
+    "total_pnl": -2272.69,
+    "positions": [
+      {
+        "ticker": "ZS",
+        "shares": 2,
+        "entry_price": 210.17999267578125,
+        "current_price": 275.07000732421875,
+        "unrealized_pnl": 129.78,
+        "unrealized_pnl_pct": 0.3087
+      }
+    ]
   }
 ]
