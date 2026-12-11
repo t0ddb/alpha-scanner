@@ -55,9 +55,17 @@
       "entry_score": 8.4,
       "cost_basis": 6838.0499267578125,
       "sequence_tags": "BONUS: first_firer=atr (+0.4; first-firer mean +78% (n=126))|PENALTY: n_led_ich=5 (-0.3; 5-led-Ich mean +19.9% (n=78))"
+    },
+    "LDOS": {
+      "entry_date": "2026-12-11",
+      "entry_price": 143.3000030517578,
+      "shares": 48,
+      "entry_score": 7.6,
+      "cost_basis": 6878.400146484375,
+      "sequence_tags": "BONUS: first_firer=dtf (+0.4; first-firer mean +61%, 95% win (n=77))|BONUS: n_led_ich=2 (+0.5; 2-led-Ich mean +76% (n=218))"
     }
   },
-  "cash": 27564.17319715023,
+  "cash": 20685.773050665855,
   "starting_equity": 100000.0,
-  "last_run_date": "2026-12-10"
+  "last_run_date": "2026-12-11"
 }
