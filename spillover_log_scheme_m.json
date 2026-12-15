@@ -20836,5 +20836,44 @@
         "unrealized_pnl_pct": -0.0059
       }
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "mode": "scheme_m",
+    "entries": [],
+    "exits": [],
+    "stops_fired": [],
+    "skipped_dup": [],
+    "open_positions": 3,
+    "open_value": 27012.96,
+    "open_unrealized_pnl": 3424.9,
+    "realized_cumulative_pnl": -69405.39,
+    "total_pnl": -65980.49,
+    "positions": [
+      {
+        "ticker": "ZS",
+        "shares": 39,
+        "entry_price": 214.63999938964844,
+        "current_price": 252.53329467773438,
+        "unrealized_pnl": 1477.84,
+        "unrealized_pnl_pct": 0.1765
+      },
+      {
+        "ticker": "AZTA",
+        "shares": 213,
+        "entry_price": 37.18000030517578,
+        "current_price": 46.3849983215332,
+        "unrealized_pnl": 1960.66,
+        "unrealized_pnl_pct": 0.2476
+      },
+      {
+        "ticker": "ZBH",
+        "shares": 68,
+        "entry_price": 107.31999969482422,
+        "current_price": 107.12000274658203,
+        "unrealized_pnl": -13.6,
+        "unrealized_pnl_pct": -0.0019
+      }
+    ]
   }
 ]
