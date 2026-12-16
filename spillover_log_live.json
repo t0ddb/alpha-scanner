@@ -13236,5 +13236,28 @@
         "unrealized_pnl_pct": 0.2016
       }
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "mode": "live",
+    "entries": [],
+    "exits": [],
+    "stops_fired": [],
+    "skipped_dup": [],
+    "open_positions": 1,
+    "open_value": 507.42,
+    "open_unrealized_pnl": 87.06,
+    "realized_cumulative_pnl": -2402.47,
+    "total_pnl": -2315.41,
+    "positions": [
+      {
+        "ticker": "ZS",
+        "shares": 2,
+        "entry_price": 210.17999267578125,
+        "current_price": 253.7100067138672,
+        "unrealized_pnl": 87.06,
+        "unrealized_pnl_pct": 0.2071
+      }
+    ]
   }
 ]

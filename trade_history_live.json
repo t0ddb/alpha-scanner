@@ -1192,6 +1192,17 @@
       "score_at_entry": 9.6,
       "reason": "Score \u2265 9.0 + 3d persist",
       "alpaca_order_id": "6569e05c-0404-41ff-811a-72d1f106b716"
+    },
+    {
+      "ticker": "LDOS",
+      "side": "buy",
+      "date": "2026-12-16",
+      "price": 134.75,
+      "qty": 3.0,
+      "cost_basis": 404.25,
+      "score_at_entry": 9.1,
+      "reason": "Score \u2265 9.0 + 3d persist",
+      "alpaca_order_id": "8908bd3b-1df4-476e-82d2-1a0d53a02b45"
     }
   ]
 }
