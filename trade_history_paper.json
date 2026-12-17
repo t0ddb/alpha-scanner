@@ -1521,6 +1521,21 @@
       "score_at_entry": 9.1,
       "reason": "Score \u2265 9.0 + 3d persist",
       "alpaca_order_id": "ea90ed52-80ad-4707-a4ea-980efd04a354"
+    },
+    {
+      "ticker": "ISRG",
+      "side": "sell",
+      "date": "2026-12-17",
+      "price": 411.0,
+      "qty": 17.0,
+      "proceeds": 6987.0,
+      "pnl": -848.0,
+      "pnl_pct": -10.82,
+      "score_at_exit": 4.9,
+      "reason": "Score exit (score 4.9 < 5.0)",
+      "hold_days": 42,
+      "score_at_entry": 9.6,
+      "alpaca_order_id": "2a7e99ac-9b16-4bf1-8b5c-c56edce59698"
     }
   ]
 }
