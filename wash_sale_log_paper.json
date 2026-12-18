@@ -14,11 +14,6 @@
       "cooldown_until": "2026-12-31",
       "exit_date": "2026-12-01",
       "loss_amount": -610.46
-    },
-    "ZS": {
-      "cooldown_until": "2026-12-17",
-      "exit_date": "2026-11-17",
-      "loss_amount": -471.5
     }
   },
   "violations": [
