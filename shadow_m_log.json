@@ -20609,5 +20609,74 @@
         "unrealized_pnl_pct": -0.0298
       }
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "entries": [],
+    "exits": [],
+    "skipped": [],
+    "stops_fired": [],
+    "candidates_total": 0,
+    "equity": 87927.92,
+    "cash": 20685.77,
+    "positions_count": 8,
+    "positions": [
+      {
+        "ticker": "S",
+        "shares": 375,
+        "entry_price": 19.6299991607666,
+        "current_price": 34.0099983215332,
+        "unrealized_pnl_pct": 0.7326
+      },
+      {
+        "ticker": "ZS",
+        "shares": 43,
+        "entry_price": 193.0500030517578,
+        "current_price": 284.45001220703125,
+        "unrealized_pnl_pct": 0.4735
+      },
+      {
+        "ticker": "TSLA",
+        "shares": 18,
+        "entry_price": 403.82000732421875,
+        "current_price": 393.3299865722656,
+        "unrealized_pnl_pct": -0.026
+      },
+      {
+        "ticker": "AZTA",
+        "shares": 148,
+        "entry_price": 45.810001373291016,
+        "current_price": 50.13999938964844,
+        "unrealized_pnl_pct": 0.0945
+      },
+      {
+        "ticker": "GSAT",
+        "shares": 80,
+        "entry_price": 86.61000061035156,
+        "current_price": 87.69999694824219,
+        "unrealized_pnl_pct": 0.0126
+      },
+      {
+        "ticker": "AAPL",
+        "shares": 20,
+        "entry_price": 349.4599914550781,
+        "current_price": 337.760009765625,
+        "unrealized_pnl_pct": -0.0335
+      },
+      {
+        "ticker": "PANW",
+        "shares": 15,
+        "entry_price": 455.8699951171875,
+        "current_price": 487.45001220703125,
+        "unrealized_pnl_pct": 0.0693
+      },
+      {
+        "ticker": "LDOS",
+        "shares": 48,
+        "entry_price": 143.3000030517578,
+        "current_price": 139.02999877929688,
+        "unrealized_pnl_pct": -0.0298
+      }
+    ]
   }
 ]
