@@ -1536,6 +1536,17 @@
       "hold_days": 42,
       "score_at_entry": 9.6,
       "alpaca_order_id": "2a7e99ac-9b16-4bf1-8b5c-c56edce59698"
+    },
+    {
+      "ticker": "AMT",
+      "side": "buy",
+      "date": "2026-12-22",
+      "price": 200.62,
+      "qty": 36.0,
+      "cost_basis": 7222.32,
+      "score_at_entry": 9.2,
+      "reason": "Score \u2265 9.0 + 3d persist",
+      "alpaca_order_id": "4d15b42f-d401-48b4-81cf-8dfabd703e4c"
     }
   ]
 }
