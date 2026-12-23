@@ -1203,6 +1203,17 @@
       "score_at_entry": 9.1,
       "reason": "Score \u2265 9.0 + 3d persist",
       "alpaca_order_id": "8908bd3b-1df4-476e-82d2-1a0d53a02b45"
+    },
+    {
+      "ticker": "AMT",
+      "side": "buy",
+      "date": "2026-12-22",
+      "price": 200.62,
+      "qty": 2.0,
+      "cost_basis": 401.24,
+      "score_at_entry": 9.2,
+      "reason": "Score \u2265 9.0 + 3d persist",
+      "alpaca_order_id": "3db88fa9-5316-4eea-a880-d9872c76f0d8"
     }
   ]
 }
