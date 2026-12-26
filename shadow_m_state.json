@@ -63,9 +63,17 @@
       "entry_score": 7.6,
       "cost_basis": 6878.400146484375,
       "sequence_tags": "BONUS: first_firer=dtf (+0.4; first-firer mean +61%, 95% win (n=77))|BONUS: n_led_ich=2 (+0.5; 2-led-Ich mean +76% (n=218))"
+    },
+    "AMT": {
+      "entry_date": "2026-12-26",
+      "entry_price": 204.2899932861328,
+      "shares": 36,
+      "entry_score": 8.05,
+      "cost_basis": 7354.439758300781,
+      "sequence_tags": "BONUS: first_firer=dtf (+0.4; first-firer mean +61%, 95% win (n=77))|BONUS: n_led_ich=1 (+0.3; 1-led-Ich mean +50% (n=546))"
     }
   },
-  "cash": 20685.773050665855,
+  "cash": 13331.333292365074,
   "starting_equity": 100000.0,
-  "last_run_date": "2026-12-25"
+  "last_run_date": "2026-12-26"
 }
