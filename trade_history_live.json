@@ -1214,6 +1214,17 @@
       "score_at_entry": 9.2,
       "reason": "Score \u2265 9.0 + 3d persist",
       "alpaca_order_id": "3db88fa9-5316-4eea-a880-d9872c76f0d8"
+    },
+    {
+      "ticker": "AMZN",
+      "side": "buy",
+      "date": "2026-12-25",
+      "price": 273.89,
+      "qty": 1.0,
+      "cost_basis": 273.89,
+      "score_at_entry": 9.0,
+      "reason": "Score \u2265 9.0 + 3d persist",
+      "alpaca_order_id": "3ddd3e19-6ee9-4017-b7f2-2fc4891af840"
     }
   ]
 }
