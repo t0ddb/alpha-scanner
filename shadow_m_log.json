@@ -21004,5 +21004,92 @@
         "unrealized_pnl_pct": 0.0
       }
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "entries": [],
+    "exits": [],
+    "skipped": [
+      {
+        "ticker": "EQIX",
+        "score": 8.1,
+        "reason": "persistence failed (priors [7.8, 7.8, 6.3])"
+      },
+      {
+        "ticker": "AMZN",
+        "score": 7.7,
+        "reason": "persistence failed (priors [7.5, 7.5, 7.2])"
+      }
+    ],
+    "stops_fired": [],
+    "candidates_total": 0,
+    "equity": 88596.52,
+    "cash": 13331.33,
+    "positions_count": 9,
+    "positions": [
+      {
+        "ticker": "S",
+        "shares": 375,
+        "entry_price": 19.6299991607666,
+        "current_price": 34.83000183105469,
+        "unrealized_pnl_pct": 0.7743
+      },
+      {
+        "ticker": "ZS",
+        "shares": 43,
+        "entry_price": 193.0500030517578,
+        "current_price": 289.8500061035156,
+        "unrealized_pnl_pct": 0.5014
+      },
+      {
+        "ticker": "TSLA",
+        "shares": 18,
+        "entry_price": 403.82000732421875,
+        "current_price": 385.8299865722656,
+        "unrealized_pnl_pct": -0.0445
+      },
+      {
+        "ticker": "AZTA",
+        "shares": 148,
+        "entry_price": 45.810001373291016,
+        "current_price": 50.06999969482422,
+        "unrealized_pnl_pct": 0.093
+      },
+      {
+        "ticker": "GSAT",
+        "shares": 80,
+        "entry_price": 86.61000061035156,
+        "current_price": 87.55000305175781,
+        "unrealized_pnl_pct": 0.0109
+      },
+      {
+        "ticker": "AAPL",
+        "shares": 20,
+        "entry_price": 349.4599914550781,
+        "current_price": 343.760009765625,
+        "unrealized_pnl_pct": -0.0163
+      },
+      {
+        "ticker": "PANW",
+        "shares": 15,
+        "entry_price": 455.8699951171875,
+        "current_price": 500.1099853515625,
+        "unrealized_pnl_pct": 0.097
+      },
+      {
+        "ticker": "LDOS",
+        "shares": 48,
+        "entry_price": 143.3000030517578,
+        "current_price": 138.5,
+        "unrealized_pnl_pct": -0.0335
+      },
+      {
+        "ticker": "AMT",
+        "shares": 36,
+        "entry_price": 204.2899932861328,
+        "current_price": 204.33999633789062,
+        "unrealized_pnl_pct": 0.0002
+      }
+    ]
   }
 ]
