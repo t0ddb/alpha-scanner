@@ -13466,5 +13466,33 @@
         "unrealized_pnl_pct": 0.3791
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "mode": "live",
+    "entries": [],
+    "exits": [],
+    "stops_fired": [],
+    "skipped_dup": [
+      {
+        "ticker": "EQIX",
+        "reason": "intended_slot_dollars <= 0"
+      }
+    ],
+    "open_positions": 1,
+    "open_value": 579.7,
+    "open_unrealized_pnl": 159.34,
+    "realized_cumulative_pnl": -2402.47,
+    "total_pnl": -2243.13,
+    "positions": [
+      {
+        "ticker": "ZS",
+        "shares": 2,
+        "entry_price": 210.17999267578125,
+        "current_price": 289.8500061035156,
+        "unrealized_pnl": 159.34,
+        "unrealized_pnl_pct": 0.3791
+      }
+    ]
   }
 ]
