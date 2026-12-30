@@ -1558,6 +1558,17 @@
       "score_at_entry": 9.0,
       "reason": "Score \u2265 9.0 + 3d persist",
       "alpaca_order_id": "e2e2c744-6eb7-499e-84d9-569a164a4f03"
+    },
+    {
+      "ticker": "EQIX",
+      "side": "buy",
+      "date": "2026-12-29",
+      "price": 1071.96,
+      "qty": 7.0,
+      "cost_basis": 7503.72,
+      "score_at_entry": 9.1,
+      "reason": "Score \u2265 9.0 + 3d persist",
+      "alpaca_order_id": "446caeff-3f9e-4609-ae7e-5f301917743c"
     }
   ]
 }

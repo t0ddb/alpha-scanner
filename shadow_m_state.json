@@ -71,9 +71,17 @@
       "entry_score": 8.05,
       "cost_basis": 7354.439758300781,
       "sequence_tags": "BONUS: first_firer=dtf (+0.4; first-firer mean +61%, 95% win (n=77))|BONUS: n_led_ich=1 (+0.3; 1-led-Ich mean +50% (n=546))"
+    },
+    "EQIX": {
+      "entry_date": "2026-12-30",
+      "entry_price": 1077.6500244140625,
+      "shares": 6,
+      "entry_score": 8.1,
+      "cost_basis": 6465.900146484375,
+      "sequence_tags": "BONUS: first_firer=dtf (+0.4; first-firer mean +61%, 95% win (n=77))|BONUS: n_led_ich=1 (+0.3; 1-led-Ich mean +50% (n=546))"
     }
   },
-  "cash": 13331.333292365074,
+  "cash": 6865.433145880699,
   "starting_equity": 100000.0,
-  "last_run_date": "2026-12-29"
+  "last_run_date": "2026-12-30"
 }
